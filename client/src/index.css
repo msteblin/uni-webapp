@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  --color-cream: #fff3c8;
+  --color-cream-light: #fffae9;
+  --color-peach: #ffd9a9;
+  --color-ink: #141414;
+  --color-muted: #5c5c5c;
+  --color-brand-orange: #d97706;
+  --color-brand-yellow: #facc15;
+  --shadow-hard: 4px 8px 0 0 #1c1c1c;
+  --shadow-hard-sm: 3px 5px 0 0 #1c1c1c;
+}
+
+/* Material Symbols: по умолчанию залитые, как в макетах */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 48;
+  line-height: 1;
+  user-select: none;
+}
+
+.icon > .material-symbols-outlined {
+  font-size: inherit;
+}
+
+/* Крестик очистки в поле поиска не вписывается в стиль */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}

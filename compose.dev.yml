@@ -1,0 +1,14 @@
+# Для разработки без контейнеров сервера и клиента:
+#   docker compose -f compose.yml -f compose.dev.yml up -d db
+# База будет доступна на localhost:5432 (порт меняется переменной DB_PORT).
+#
+# Тестовая база для интеграционных тестов сервера на localhost:5433:
+#   docker compose -f compose.yml -f compose.dev.yml --profile test up -d db-test
+services:
+  db:
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+
+  db-test:
+    ports:
+      - "127.0.0.1:${TEST_DB_PORT:-5433}:5432"
